@@ -1,0 +1,9 @@
+# Personal workspace/theme mappings — keep out of version control.
+# Copy mappings.example.json to mappings.json and fill in your own IDs.
+mappings.json
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
